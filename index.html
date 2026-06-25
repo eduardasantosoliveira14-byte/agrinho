@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroLógica - Simulador Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Agro Forte, Futuro Sustentável</h1>
+        <p>Simulador de Tomada de Decisão no Campo</p>
+    </header>
+
+    <main class="container">
+        <section class="decisions">
+            <h2>Escolha sua Estratégia de Irrigação:</h2>
+            <div class="button-group">
+                <button onclick="simular('tradicional')">Irrigação por Aspersão Comum</button>
+                <button onclick="simular('sustentavel')">Irrigação por Gotejamento (Eficiente)</button>
+            </div>
+        </section>
+
+        <section class="results">
+            <h2>Painel da Fazenda</h2>
+            <div class="metrics">
+                <div class="card">
+                    <h3>Economia de Água</h3>
+                    <p id="agua">0%</p>
+                </div>
+                <div class="card">
+                    <h3>Produtividade</h3>
+                    <p id="producao">100%</p>
+                </div>
+                <div class="card">
+                    <h3>Impacto Ambiental</h3>
+                    <p id="impacto">Neutro</p>
+                </div>
+            </div>
+            <div id="feedback" class="feedback-box">
+                Escolha uma opção acima para ver o impacto da sua decisão.
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Tecnologia a serviço da sustentabilidade no campo.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
